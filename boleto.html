@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco Master | Boleto</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="boleto-header">
+        <h1 class="titulo-pagina">Boleto</h1>
+        <div class="btn-camera">
+            <i class="fa-solid fa-camera"></i>
+            <p>ler código</p>
+        </div>
+    </header>
+
+    <main class="boleto-main">
+
+        <section class="area-codigo">
+            <div class="input-boleto">
+                <input type="text" class="campo-boleto" placeholder="Digite ou cole o código de barras">
+                <button type="submit" class="btn-boleto">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <div class="atalhos-boleto">
+                <button type="button" class="atalho-boleto-btn" id="btn-colar-codigo">
+                    <i class="fa-regular fa-paste"></i>
+                    <span>Colar código</span>
+                </button>
+                <button type="button" class="atalho-boleto-btn">
+                    <i class="fa-solid fa-file-pdf"></i>
+                    <span>Importar PDF</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="boletos-salvos">
+            <h2>Boletos próximos do vencimento</h2>
+
+            <div class="boleto-item">
+                <div class="boleto-info">
+                    <i class="fa-solid fa-bolt"></i>
+                    <div>
+                        <p class="boleto-nome">Enel Distribuição Ceará</p>
+                        <span class="boleto-vencimento">Vence em 10 Dez • R$ 189,54</span>
+                    </div>
+                </div>
+                <button type="button" class="btn-pagar-boleto">PAGAR</button>
+            </div>
+
+            <div class="boleto-item">
+                <div class="boleto-info">
+                    <i class="fa-solid fa-wifi"></i>
+                    <div>
+                        <p class="boleto-nome">Internet Fibra Óptica</p>
+                        <span class="boleto-vencimento">Vence em 15 Dez • R$ 119,90</span>
+                    </div>
+                </div>
+                <button type="button" class="btn-pagar-boleto">PAGAR</button>
+            </div>
+
+            <div class="boleto-item">
+                <div class="boleto-info">
+                    <i class="fa-solid fa-droplet"></i>
+                    <div>
+                        <p class="boleto-nome">Cagece • Água e Esgoto</p>
+                        <span class="boleto-vencimento">Vence em 20 Dez • R$ 84,20</span>
+                    </div>
+                </div>
+                <button type="button" class="btn-pagar-boleto">PAGAR</button>
+            </div>
+
+            <div class="boleto-item">
+                <div class="boleto-info">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <div>
+                        <p class="boleto-nome">Mensalidade Faculdade</p>
+                        <span class="boleto-vencimento">Vence em 25 Dez • R$ 650,00</span>
+                    </div>
+                </div>
+                <button type="button" class="btn-pagar-boleto">PAGAR</button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape-boleto">
+        <p>&copy; 2026 Banco Master • Atendimento 24h</p>
+    </footer>
+
+    <nav class="menu-inferior" aria-label="Menu de navegação inferior">
+        <ul>
+            <li>
+                <a href="painel.html" class="menu-item" aria-label="Início">
+                    <i class="fa-solid fa-house"></i>
+                </a>
+            </li>
+            <li>
+                <a href="pix.html" class="menu-item" aria-label="Pix">
+                    <i class="fa-brands fa-pix"></i>
+                </a>
+            </li>
+            <li>
+                <a href="cartoes.html" class="menu-item" aria-label="Cartões">
+                    <i class="fa-regular fa-credit-card"></i>
+                </a>
+            </li>
+            <li>
+                <a href="perfil.html" class="menu-item" aria-label="Perfil">
+                    <i class="fa-solid fa-user"></i>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+<script src="js/script.js"></script>
+</body>
+</html>

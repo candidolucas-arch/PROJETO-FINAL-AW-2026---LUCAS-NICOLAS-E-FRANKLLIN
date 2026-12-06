@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco Master | Extrato</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="extrato-header">
+        <h1 class="titulo-pagina">Extrato</h1>
+        <div class="btn-exportar">
+            <i class="fa-solid fa-file-arrow-down"></i>
+            <p>exportar</p>
+        </div>
+    </header>
+
+    <main class="extrato-main">
+
+        <section class="extrato-card" aria-label="Resumo do período">
+            <p class="extrato-titulo">
+                Saldo disponível (R$)
+                <button type="button" id="btn-olho-extrato" class="btn-olho" aria-label="ocultar ou mostrar saldo">
+                    <i class="fa-solid fa-eye"></i>
+                </button>
+            </p>
+            <div class="saldo-extrato">
+                <p id="valor-extrato">1.234,56</p>
+            </div>
+
+            <div class="resumo-movimentacoes">
+                <div class="resumo-item entrada">
+                    <span>Entradas no mês</span>
+                    <strong>+ R$ 3.500,00</strong>
+                </div>
+                <div class="resumo-item saida">
+                    <span>Saídas no mês</span>
+                    <strong>- R$ 2.265,44</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="movimentacoes-salvas">
+            <div class="filtros-extrato">
+                <button type="button" class="filtro-item ativo">Todos</button>
+                <button type="button" class="filtro-item">Entradas</button>
+                <button type="button" class="filtro-item">Saídas</button>
+                <button type="button" class="filtro-item">Pix</button>
+            </div>
+
+            <h2>Histórico</h2>
+
+            <div class="movimentacao">
+                <div class="mov-info">
+                    <i class="fa-brands fa-pix"></i>
+                    <div>
+                        <p class="mov-nome">Pix enviado • João Silva</p>
+                        <span class="mov-data">Hoje, 14:30</span>
+                    </div>
+                </div>
+                <p class="mov-valor negativo">- R$ 150,00</p>
+            </div>
+
+            <div class="movimentacao">
+                <div class="mov-info">
+                    <i class="fa-solid fa-arrow-down"></i>
+                    <div>
+                        <p class="mov-nome">Salário • Empresa Tech</p>
+                        <span class="mov-data">05 Dez, 08:15</span>
+                    </div>
+                </div>
+                <p class="mov-valor positivo">+ R$ 3.500,00</p>
+            </div>
+
+            <div class="movimentacao">
+                <div class="mov-info">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <div>
+                        <p class="mov-nome">Supermercado Central</p>
+                        <span class="mov-data">03 Dez, 18:42</span>
+                    </div>
+                </div>
+                <p class="mov-valor negativo">- R$ 420,90</p>
+            </div>
+
+            <div class="movimentacao">
+                <div class="mov-info">
+                    <i class="fa-solid fa-piggy-bank"></i>
+                    <div>
+                        <p class="mov-nome">Guardado no Cofrinho</p>
+                        <span class="mov-data">01 Dez, 10:00</span>
+                    </div>
+                </div>
+                <p class="mov-valor negativo">- R$ 300,00</p>
+            </div>
+
+            <div class="movimentacao">
+                <div class="mov-info">
+                    <i class="fa-solid fa-barcode"></i>
+                    <div>
+                        <p class="mov-nome">Pagamento Boleto • Energia</p>
+                        <span class="mov-data">28 Nov, 16:20</span>
+                    </div>
+                </div>
+                <p class="mov-valor negativo">- R$ 189,54</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape-extrato">
+        <p>&copy; 2026 Banco Master • Atendimento 24h</p>
+    </footer>
+
+    <nav class="menu-inferior" aria-label="Menu de navegação inferior">
+        <ul>
+            <li>
+                <a href="painel.html" class="menu-item" aria-label="Início">
+                    <i class="fa-solid fa-house"></i>
+                </a>
+            </li>
+            <li>
+                <a href="pix.html" class="menu-item" aria-label="Pix">
+                    <i class="fa-brands fa-pix"></i>
+                </a>
+            </li>
+            <li>
+                <a href="cartoes.html" class="menu-item" aria-label="Cartões">
+                    <i class="fa-regular fa-credit-card"></i>
+                </a>
+            </li>
+            <li>
+                <a href="perfil.html" class="menu-item" aria-label="Perfil">
+                    <i class="fa-solid fa-user"></i>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+<script src="js/script.js"></script>
+</body>
+</html>

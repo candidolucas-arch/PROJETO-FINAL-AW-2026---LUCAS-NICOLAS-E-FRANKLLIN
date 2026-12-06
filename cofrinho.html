@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco Master | Cofrinho</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="cofrinho-header">
+        <h1 class="titulo-pagina">Cofrinho</h1>
+        <div class="novo-cofrinho">
+            <i class="fa-solid fa-plus"></i>
+            <p>novo objetivo</p>
+        </div>
+    </header>
+
+    <main class="cofrinho-main">
+
+        <section class="cofrinho-card" aria-label="Total guardado no cofrinho">
+            <p class="cofrinho-titulo">
+                Total guardado (R$)
+                <button type="button" id="btn-olho-cofrinho" class="btn-olho" aria-label="ocultar ou mostrar valor">
+                    <i class="fa-solid fa-eye"></i>
+                </button>
+            </p>
+            <div class="valor-guardado">
+                <p>2.450,00</p>
+                <span class="rendimento">+ R$ 24,50 este mês</span>
+            </div>
+
+            <div class="botoes-cofrinho">
+                <button type="button" class="btn-guardar">
+                    <i class="fa-solid fa-piggy-bank"></i>
+                    GUARDAR
+                </button>
+                <button type="button" class="btn-resgatar">
+                    RESGATAR
+                </button>
+            </div>
+        </section>
+
+        <section class="metas-salvas">
+            <h2>Meus objetivos</h2>
+
+            <div class="meta">
+                <div class="meta-topo">
+                    <div class="meta-info">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <div>
+                            <p class="meta-nome">Reserva de Emergência</p>
+                            <span class="meta-sub">R$ 1.500,00 de R$ 3.000,00</span>
+                        </div>
+                    </div>
+                    <p class="meta-porcentagem">50%</p>
+                </div>
+                <div class="barra-fundo">
+                    <div class="barra-preenchimento" style="width: 50%;"></div>
+                </div>
+            </div>
+
+            <div class="meta">
+                <div class="meta-topo">
+                    <div class="meta-info">
+                        <i class="fa-solid fa-plane"></i>
+                        <div>
+                            <p class="meta-nome">Viagem de Férias</p>
+                            <span class="meta-sub">R$ 600,00 de R$ 2.000,00</span>
+                        </div>
+                    </div>
+                    <p class="meta-porcentagem">30%</p>
+                </div>
+                <div class="barra-fundo">
+                    <div class="barra-preenchimento" style="width: 30%;"></div>
+                </div>
+            </div>
+
+            <div class="meta">
+                <div class="meta-topo">
+                    <div class="meta-info">
+                        <i class="fa-solid fa-laptop"></i>
+                        <div>
+                            <p class="meta-nome">Notebook Novo</p>
+                            <span class="meta-sub">R$ 350,00 de R$ 3.500,00</span>
+                        </div>
+                    </div>
+                    <p class="meta-porcentagem">10%</p>
+                </div>
+                <div class="barra-fundo">
+                    <div class="barra-preenchimento" style="width: 10%;"></div>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape-cofrinho">
+        <p>&copy; 2026 Banco Master • Atendimento 24h</p>
+    </footer>
+
+    <nav class="menu-inferior" aria-label="Menu de navegação inferior">
+        <ul>
+            <li>
+                <a href="painel.html" class="menu-item" aria-label="Início">
+                    <i class="fa-solid fa-house"></i>
+                </a>
+            </li>
+            <li>
+                <a href="pix.html" class="menu-item" aria-label="Pix">
+                    <i class="fa-brands fa-pix"></i>
+                </a>
+            </li>
+            <li>
+                <a href="cartoes.html" class="menu-item" aria-label="Cartões">
+                    <i class="fa-regular fa-credit-card"></i>
+                </a>
+            </li>
+            <li>
+                <a href="perfil.html" class="menu-item" aria-label="Perfil">
+                    <i class="fa-solid fa-user"></i>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco Master | Empréstimo</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="emprestimo-header">
+        <h1 class="titulo-pagina">Empréstimo</h1>
+        <div class="btn-contratos">
+            <i class="fa-regular fa-file-lines"></i>
+            <p>meus contratos</p>
+        </div>
+    </header>
+
+    <main class="emprestimo-main">
+
+        <section class="emprestimo-card" aria-label="Limite pré-aprovado">
+            <p class="emprestimo-titulo">Limite pré-aprovado (R$)</p>
+            <div class="valor-aprovado">
+                <p>10.000,00</p>
+                <span class="taxa-juros">Taxa de 1,99% a.m.</span>
+            </div>
+
+            <form class="form-emprestimo">
+                <div class="campo-grupo">
+                    <label for="valor-emprestimo">Quanto você precisa? (R$)</label>
+                    <input type="text" id="valor-emprestimo" placeholder="Ex: 2.000,00">
+                </div>
+
+                <div class="parcelas-opcoes">
+                    <button type="button" class="parcela-btn ativo">6x</button>
+                    <button type="button" class="parcela-btn">12x</button>
+                    <button type="button" class="parcela-btn">24x</button>
+                    <button type="button" class="parcela-btn">36x</button>
+                </div>
+
+                <button type="submit" class="btn-contratar">
+                    <i class="fa-solid fa-hand-holding-dollar"></i>
+                    CONTRATAR AGORA
+                </button>
+            </form>
+        </section>
+
+        <section class="ofertas-salvas">
+            <h2>Valores rápidos</h2>
+
+            <div class="oferta-item" data-valor="1.000,00">
+                <div class="oferta-info">
+                    <i class="fa-solid fa-bolt"></i>
+                    <div>
+                        <p class="oferta-nome">R$ 1.000,00 na hora</p>
+                        <span class="oferta-sub">12x de R$ 94,50 • Cai direto na conta</span>
+                    </div>
+                </div>
+                <i class="fa-solid fa-chevron-right seta-oferta"></i>
+            </div>
+
+            <div class="oferta-item" data-valor="3.000,00">
+                <div class="oferta-info">
+                    <i class="fa-solid fa-star"></i>
+                    <div>
+                        <p class="oferta-nome">R$ 3.000,00 na hora</p>
+                        <span class="oferta-sub">24x de R$ 158,20 • Primeira parcela em 30 dias</span>
+                    </div>
+                </div>
+                <i class="fa-solid fa-chevron-right seta-oferta"></i>
+            </div>
+
+            <div class="oferta-item" data-valor="5.000,00">
+                <div class="oferta-info">
+                    <i class="fa-solid fa-gem"></i>
+                    <div>
+                        <p class="oferta-nome">R$ 5.000,00 na hora</p>
+                        <span class="oferta-sub">36x de R$ 196,00 • Sem burocracia</span>
+                    </div>
+                </div>
+                <i class="fa-solid fa-chevron-right seta-oferta"></i>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape-emprestimo">
+        <p>&copy; 2026 Banco Master • Atendimento 24h</p>
+    </footer>
+
+    <nav class="menu-inferior" aria-label="Menu de navegação inferior">
+        <ul>
+            <li>
+                <a href="painel.html" class="menu-item" aria-label="Início">
+                    <i class="fa-solid fa-house"></i>
+                </a>
+            </li>
+            <li>
+                <a href="pix.html" class="menu-item" aria-label="Pix">
+                    <i class="fa-brands fa-pix"></i>
+                </a>
+            </li>
+            <li>
+                <a href="cartoes.html" class="menu-item" aria-label="Cartões">
+                    <i class="fa-regular fa-credit-card"></i>
+                </a>
+            </li>
+            <li>
+                <a href="perfil.html" class="menu-item" aria-label="Perfil">
+                    <i class="fa-solid fa-user"></i>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+<script src="js/script.js"></script>
+</body>
+</html>

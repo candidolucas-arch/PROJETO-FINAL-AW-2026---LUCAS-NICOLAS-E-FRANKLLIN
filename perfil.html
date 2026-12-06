@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco Master | Perfil</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="perfil-container">
+        <header class="perfil-header">
+            <h1>Meu Perfil</h1>
+        </header>
+
+        <section class="perfil-card-usuario">
+            <div class="usuario-topo">
+                <div class="usuario-avatar">FS</div>
+                <div class="usuario-info">
+                    <h2>Francisco A. Silva</h2>
+                    <span class="usuario-badge">Conta Master Black</span>
+                </div>
+            </div>
+
+            <div class="dados-bancarios">
+                <div class="dado-item">
+                    <span>Agência</span>
+                    <strong>0001</strong>
+                </div>
+                <div class="dado-item">
+                    <span>Conta</span>
+                    <strong>123456-7</strong>
+                </div>
+                <div class="dado-item">
+                    <span>Banco</span>
+                    <strong>339 - Master</strong>
+                </div>
+                <button type="button" class="btn-copiar-dados" id="btn-copiar-conta" title="Copiar dados da conta">
+                    <i class="fa-regular fa-copy"></i>
+                </button>
+            </div>
+        </section>
+
+        <section class="perfil-grupo">
+            <h3 class="grupo-titulo">Minha conta</h3>
+            <div class="grupo-lista">
+                <a href="#" class="perfil-item">
+                    <div class="item-esquerda">
+                        <span class="item-icone"><i class="fa-regular fa-user"></i></span>
+                        <span class="item-texto">Dados pessoais</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-right item-seta"></i>
+                </a>
+
+                <a href="#" class="perfil-item">
+                    <div class="item-esquerda">
+                        <span class="item-icone"><i class="fa-solid fa-qrcode"></i></span>
+                        <span class="item-texto">Minhas chaves Pix</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-right item-seta"></i>
+                </a>
+
+                <a href="#" class="perfil-item">
+                    <div class="item-esquerda">
+                        <span class="item-icone"><i class="fa-regular fa-file-lines"></i></span>
+                        <span class="item-texto">Informe de rendimentos</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-right item-seta"></i>
+                </a>
+            </div>
+        </section>
+
+        <section class="perfil-grupo">
+            <h3 class="grupo-titulo">Segurança e app</h3>
+            <div class="grupo-lista">
+                <a href="#" class="perfil-item">
+                    <div class="item-esquerda">
+                        <span class="item-icone"><i class="fa-solid fa-shield-halved"></i></span>
+                        <span class="item-texto">Senhas e segurança</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-right item-seta"></i>
+                </a>
+
+                <div class="perfil-item">
+                    <div class="item-esquerda">
+                        <span class="item-icone"><i class="fa-solid fa-fingerprint"></i></span>
+                        <span class="item-texto">Entrar com biometria</span>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" checked>
+                        <span class="slider"></span>
+                    </label>
+                </div>
+
+                <a href="#" class="perfil-item">
+                    <div class="item-esquerda">
+                        <span class="item-icone"><i class="fa-regular fa-bell"></i></span>
+                        <span class="item-texto">Notificações</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-right item-seta"></i>
+                </a>
+
+                <a href="#" class="perfil-item">
+                    <div class="item-esquerda">
+                        <span class="item-icone"><i class="fa-regular fa-circle-question"></i></span>
+                        <span class="item-texto">Central de ajuda</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-right item-seta"></i>
+                </a>
+            </div>
+        </section>
+
+        <button type="button" class="btn-sair">
+            <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            Sair do aplicativo
+        </button>
+    </main>
+
+    <footer class="rodape-perfil">
+        <p>&copy; 2026 Banco Master • Atendimento 24h</p>
+    </footer>
+
+    <nav class="menu-inferior" aria-label="Menu de navegação inferior">
+        <ul>
+            <li>
+                <a href="painel.html" class="menu-item" aria-label="Início">
+                    <i class="fa-solid fa-house"></i>
+                </a>
+            </li>
+            <li>
+                <a href="pix.html" class="menu-item" aria-label="Pix">
+                    <i class="fa-brands fa-pix"></i>
+                </a>
+            </li>
+            <li>
+                <a href="cartoes.html" class="menu-item" aria-label="Cartões">
+                    <i class="fa-regular fa-credit-card"></i>
+                </a>
+            </li>
+            <li>
+                <a href="perfil.html" class="menu-item" aria-current="page" aria-label="Perfil">
+                    <i class="fa-solid fa-user"></i>
+                </a>
+            </li>
+        </ul>
+    </nav>
+<script src="js/script.js"></script>
+</body>
+</html>
