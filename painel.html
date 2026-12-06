@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco Master | Bem-vindo</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="painel-body">
+    <header>
+        <img src="img/logo1.png" alt="Logo do Banco Master" class="logo">
+    </header>
+
+    <main>
+        <h1 class="saudacoes">Boa tarde, <span class="nome-perfil">Francisco</span>!</h1>
+
+        <section class="saldo-card" aria-label="Saldo da conta">
+            <p class="saldo-titulo">
+                Saldo (R$)
+                <button type="button" id="btn-olho" class="btn-olho" aria-label="não ou mostrar saldo">
+                    <i class="fa-solid fa-eye" id="olho-saldo"></i>
+                </button>
+            </p>
+            <div class="saldo">
+                <p id="valor-saldo">1.234,56</p>
+                <a href="extrato.html" class="btn-extrato">EXTRATO</a>
+            </div>
+        </section>
+
+        <section class="secao-pesquisa">
+            <form>
+                <label for="campo-busca">O que você deseja fazer hoje?</label>
+                <div class="card-pesquisa">
+                    <input type="text" id="campo-busca" placeholder="Digite aqui..."></input>
+                    <button type="submit" class="btn-pesquisa">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </div>
+            </form>            
+        </section>
+
+        <section class="cards-opcoes">
+            
+            <div class="card">
+                <a href="pix.html">
+                <i class="fa-brands fa-pix"></i>
+                <p>PIX</p>
+                </a>
+            </div>
+
+            <div class="card">
+                <a href="extrato.html">
+                <i class="fa-regular fa-file-lines"></i>
+                <p>EXTRATO</p>
+                </a>
+            </div>
+
+            <div class="card">
+                <a href="boleto.html">
+                <i class="fa-solid fa-barcode"></i>
+                <p>BOLETO</p>
+                </a>
+            </div>
+
+            <div class="card">
+                <a href="cofrinho.html">
+                <i class="fa-solid fa-piggy-bank"></i>
+                <p>COFRINHO</p>
+                </a>
+            </div>
+
+            <div class="card">
+                <a href="cartoes.html">
+                <i class="fa-regular fa-credit-card"></i>
+                <p>CARTÕES</p>
+                </a>
+            </div>
+
+            <div class="card">
+                <a href="emprestimo.html">
+                <i class="fa-solid fa-hand-holding-dollar"></i>
+                <p>EMPRÉSTIMO</p>
+                </a>
+            </div>
+        </section>
+
+        <section class="banner-painel">
+            <a href="#" target="_blank">
+            <img src="img/banner1.jpeg" alt="Banco Master: o banco para você que é MEI - Saiba mais" class="banner1">
+            </a>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>&copy; 2026 Banco Master • Atendimento 24h</p>
+    </footer>
+
+    <nav class="menu-inferior" aria-label="Menu de navegação inferior">
+        <ul>
+            <li>
+                <a href="painel.html" class="menu-item" aria-current="page" aria-label="Início">
+                    <i class="fa-solid fa-house"></i>
+                </a>
+            </li>
+            <li>
+                <a href="pix.html" class="menu-item" aria-label="Pix">
+                    <i class="fa-brands fa-pix"></i>
+                </a>
+            </li>
+            <li>
+                <a href="cartoes.html" class="menu-item" aria-label="Cartões">
+                    <i class="fa-regular fa-credit-card"></i>
+                </a>
+            </li>
+            <li>
+                <a href="perfil.html" class="menu-item" aria-label="Perfil">
+                    <i class="fa-solid fa-user"></i>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+
+
+
+<script src="js/script.js"></script>
+</body>
+</html>

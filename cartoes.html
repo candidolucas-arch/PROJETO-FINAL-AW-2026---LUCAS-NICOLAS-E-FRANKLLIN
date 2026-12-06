@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco Master | Cartões</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="cartoes-header">
+            <h1 class="titulo-pagina">Cartões</h1>
+            <div class="chaves-pix">
+            <i class="fa-solid fa-plus"></i>
+            <p>adicionar cartão</p>
+        </div>
+
+        </div>
+    </header>
+
+    <main>
+        <section class="cartoes">
+            <div class="cartao">
+                <img src="img/cartao-verde.png" alt="Cartão Banco Master">
+            </div>
+            <div class="limite-box">
+                <div class="limite-textos">
+                    <span>Limite utilizado: <strong>R$ 1.850,00</strong></span>
+                    <span>Disponível: <strong>R$ 3.150,00</strong></span>
+                </div>
+
+            <div class="barra-fundo" role="progressbar" aria-valuenow="37" aria-valuemin="0" aria-valuemax="100" aria-label="Limite utilizado do cartão">
+                <div class="barra-preenchimento" style="width: 37%;"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="acoes-cartao" aria-label="Ações rápidas do cartão">
+            <button type="button" class="acao-item">
+                <span class="acao-icone">
+                    <i class="fa-solid fa-lock"></i>
+                </span>
+                <span class="acao-texto">Bloquear</span>
+            </button>
+
+            <button type="button" class="acao-item">
+                <span class="acao-icone">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                </span>
+                <span class="acao-texto">Virtual</span>
+            </button>
+
+            <button type="button" class="acao-item">
+                <span class="acao-icone">
+                    <i class="fa-solid fa-sliders"></i>
+                </span>
+                <span class="acao-texto">Limite</span>
+            </button>
+
+            <button type="button" class="acao-item">
+                <span class="acao-icone">
+                    <i class="fa-solid fa-key"></i>
+                </span>
+                <span class="acao-texto">Senha</span>
+            </button>
+        </section>
+
+        <section class="fatura-card" aria-labelledby="titulo-fatura">
+            <div class="fatura-topo">
+                <div>
+                    <span id="titulo-fatura" class="fatura-label">Fatura atual</span>
+                    <h2 class="fatura-valor">R$ 1.850,00</h2>
+                </div>
+                <span class="fatura-status">Aberta</span>
+            </div>
+
+            <p class="fatura-vencimento">
+                Fecha em <strong>12/12</strong> • Vence em <strong>19/12</strong>
+            </p>
+
+            <div class="fatura-botoes">
+                <button type="button" class="btn-fatura-primario">Pagar fatura</button>
+                <button type="button" class="btn-fatura-secundario">Ver resumo</button>
+             </div>
+            </section>
+    </main>
+
+    <footer class="rodape-cartoes">
+        <p>&copy; 2026 Banco Master • Atendimento 24h</p>
+    </footer>
+
+    <nav class="menu-inferior" aria-label="Menu de navegação inferior">
+        <ul>
+            <li>
+                <a href="painel.html" class="menu-item" aria-label="Início">
+                    <i class="fa-solid fa-house"></i>
+                </a>
+            </li>
+            <li>
+                <a href="pix.html" class="menu-item" aria-label="Pix">
+                    <i class="fa-brands fa-pix"></i>
+                </a>
+            </li>
+            <li>
+                <a href="cartoes.html" class="menu-item" aria-current="page" aria-label="Cartões">
+                    <i class="fa-regular fa-credit-card"></i>
+                </a>
+            </li>
+            <li>
+                <a href="perfil.html" class="menu-item" aria-label="Perfil">
+                    <i class="fa-solid fa-user"></i>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+<script src="js/script.js"></script>
+</body>
+</html>
