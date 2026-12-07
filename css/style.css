@@ -2030,23 +2030,50 @@ header img {
     margin-bottom: 16px;
 }
 
-.movimentacao {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 14px 15px;
+.extrato-tabela-box {
+    width: 100%;
+    overflow-x: auto;
     background-color: var(--cor-superficie);
     border-radius: var(--raio-borda);
     border: 2px solid var(--cor-borda);
     box-shadow: var(--sombra-card);
-    margin-bottom: 12px;
+}
+
+.extrato-tabela {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.extrato-tabela thead {
+    background-color: #eafdea;
+    border-bottom: 2px solid var(--cor-borda);
+}
+
+.extrato-tabela th {
+    padding: 14px 15px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--cor-primaria);
+}
+
+.movimentacao-linha {
+    border-bottom: 1px solid var(--cor-borda);
     cursor: pointer;
     transition: 0.25s;
 }
 
-.movimentacao:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(16, 110, 23, 0.25);
+.movimentacao-linha:last-child {
+    border-bottom: none;
+}
+
+.movimentacao-linha:hover {
+    background-color: var(--cor-fundo);
+}
+
+.extrato-tabela td {
+    padding: 14px 15px;
+    vertical-align: middle;
 }
 
 .mov-info {
